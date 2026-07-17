@@ -79,26 +79,3 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
-
-## GitHub stats
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Gamal-Abouelhamd&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=false" alt="Gamal's GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=Gamal-Abouelhamd&layout=compact&langs_count=8&theme=dracula&hide_border=false" alt="Gamal's most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Gamal-Abouelhamd&theme=dracula&hide_border=false" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Gamal-Abouelhamd&theme=dracula&no-frame=false&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gamal-Abouelhamd&theme=dracula&hide_border=false&area=true" alt="GitHub activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Gamal-Abouelhamd&style=for-the-badge&color=blueviolet" alt="Profile views" />
-</p>
